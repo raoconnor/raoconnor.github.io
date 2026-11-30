@@ -1,8 +1,9 @@
 # From Tokens to GPUs: Controlling Enterprise AI Costs with Nutanix Agent Gateway
 
+
+![import-model](https://raoconnor.github.io/docs/assets/images/gpu.png)
+
 If someone in your organization is building AI models, what affects the cost, and how can cost predictability be achieved?”
-
-
 
 ## How AI usage actually drives cost
 
