@@ -67,7 +67,7 @@ For anyone running Nutanix today, this is a practical first step toward hybrid A
 
 ## Watch and read Marco's demo
 
-Marco walks through the whole setup in the console: allowing models, adding cloud providers, building the unified endpoint, issuing keys and running each failure test live. The video is about 11 minutes, with English subtitles, and the post covers every step in detail.
+Marco walks through the whole setup in the console: allowing models, adding cloud providers, building the unified endpoint, issuing keys and running each failure test live. The video is about 11 minutes, and the post covers every step in detail.
 
 **Read the post and watch the video:** [AI That Keeps Answering, by Marco Fabbri](https://marcofabbri.com/nai-gateway-fallback/)
 
