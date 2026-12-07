@@ -1,3 +1,20 @@
+---
+title: "From Tokens to GPUs: Controlling Enterprise AI Costs with Nutanix Agent Gateway"
+author: "Russell OConnor"
+date: 2026-12-07
+categories:
+  - Cloud Infrastructure
+  - Artificial Intelligence
+tags:
+  - Nutanix
+  - PrivateAI
+  - AIInfrastructure
+  - HybridCloud
+  - DataSovereignty
+---
+
+
+
 # From Tokens to GPUs: Controlling Enterprise AI Costs with Nutanix Agent Gateway
 
 
@@ -147,8 +164,8 @@ The technology is the easy part. The real work is agreeing on **who owns which b
 
 AI agent costs are shaped by many small decisions made by developers and platform teams every day: which model to use, where it comes from, how much GPU capacity it receives, and how the agent loops. You can't govern what you can't see, and you can't change a decision after it's made. An Agent Gateway, together with validated models that come with known resource requirements, puts usage and cost data where the decisions happen. For infrastructure teams it's a chance to be the people who enable AI safely and affordably, not the people asked to explain the bill.
 
-Tags: 
+
 *Views are my own.*
 
-tags: #FinOps #AI #Tokenomics #AgenticAI #PlatformEngineering #HuggingFace #Nutanix #NutanixMCX #MulticloudExperts #MCX #MCExperts
+Tags: #FinOps #AI #Tokenomics #AgenticAI #PlatformEngineering #HuggingFace #Nutanix #NutanixMCX #MulticloudExperts #MCX #MCExperts
 
