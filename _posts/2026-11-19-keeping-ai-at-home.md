@@ -136,7 +136,7 @@ It's the same pattern infrastructure teams already use for reserved and on-deman
 
 Views are my own.
 
-tags: [AI, Nutanix, Tokenomics, AgenticAI, AI]
+Tags: #AI #Nutanix #NutanixMCX #MulticloudExperts #MCX #MCExperts
 
 ## Sources
 
