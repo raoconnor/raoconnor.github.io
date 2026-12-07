@@ -136,7 +136,7 @@ It's the same pattern infrastructure teams already use for reserved and on-deman
 
 Views are my own.
 
-Tags: #AI #Nutanix #NutanixMCX #MulticloudExperts #MCX #MCExperts
+Tags: #NutanixStories #MCExperts #MCX #Nutanix #NutanixMCX #MulticloudExperts #MCX #AI
 
 ## Sources
 
