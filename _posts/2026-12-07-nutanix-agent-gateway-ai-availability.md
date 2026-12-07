@@ -80,4 +80,4 @@ While you are there, have a look around [marcofabbri.com](https://marcofabbri.co
 - [Nutanix Enterprise AI 2.7 is now available, Nutanix Community](https://next.nutanix.com/nutanix-agentic-ai-180/nutanix-enterprise-ai-nai-2-7-is-now-available-45620)
 - [Introducing Nutanix Agent Gateway, Nutanix blog](https://www.nutanix.com/blog/introducing-nutanix-agent-gateway)
 
-tags: [Nutanix Enterprise AI, NAI, Agent Gateway, high availability, hybrid AI]
+Tags: #Nutanix #NutanixMCX #MulticloudExperts #MCX #MCExperts
