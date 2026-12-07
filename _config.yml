@@ -17,12 +17,6 @@ linkedin_username: "russelloconnor"
 
 lang: en
 
-defaults:
-  - scope:
-      path: "es"
-    values:
-      lang: es
-
 #########################################################################################
 ######### Nothing below needs to be changed (unless you know what you're doing) #########
 #########################################################################################
@@ -48,3 +42,7 @@ defaults:
       type: post
     values:
       tags: Other
+  - scope:
+      path: "es"
+    values:
+      lang: es
