@@ -20,7 +20,7 @@ We would never design a database or a storage tier with a single point of failur
 
 ## What Agent Gateway does
 
-Nutanix Agent Gateway is part of [Nutanix Enterprise AI](https://www.nutanix.com/library/datasheets/nutanix-enterprise-ai) (NAI). It gives developers one API that reaches both public frontier models and private, self-hosted models. It became generally available in NAI 2.7, where it grew out of the earlier AI Gateway and its Unified Endpoints ([NAI 2.7 release notes](https://next.nutanix.com/nutanix-agentic-ai-180/nutanix-enterprise-ai-nai-2-7-is-now-available-45620)).
+Nutanix Agent Gateway is part of [Nutanix Enterprise AI](https://www.nutanix.com/library/datasheets/nutanix-enterprise-ai) (NAI). It gives developers one API that reaches both public frontier models and private, self-hosted models. It became generally available in NAI 2.7, where it grew out of the earlier AI Gateway and its Unified Endpoints.
 
 For availability, the key idea is the unified endpoint:
 
@@ -32,7 +32,7 @@ The application keeps calling the same endpoint. The gateway decides who answers
 
 ## What Marco's demo shows
 
-Marco builds a unified endpoint with three targets in order: Claude, then Gemini, then a small private model running locally. His lab is deliberately modest. It is NAI 2.8.1 on one VM with 16 vCPUs, 64 GB of RAM and no GPU. The private fallback is Qwen 2.5 (0.5B), running on CPU under vLLM at about 5 tokens per second. The client is Pi, an open-source terminal coding agent, but any OpenAI-compatible client would do. Every answer shows which backend served it, so you can see the fallback happen.
+Marco builds a unified endpoint with three targets in order: Claude, then Gemini, then private fallback based on Qwen 2.5 (0.5B), running on CPU under vLLM at about 5 tokens per second. 
 
 He then breaks things on purpose:
 
@@ -55,10 +55,9 @@ This matters. Without it, fallback would become a way around the budgets you set
 
 ## What to take into production
 
-Marco is clear that his lab numbers are not sizing guidance. A 0.5B model on three vCPUs is there to prove the path works, not to carry real load. What transfers is the design:
 
 1. **Put a gateway between applications and models.** One endpoint and one key per application, and no provider keys inside application code.
-2. **Order your fallback deliberately.** Public providers first for quality and cost, then a private model on your own infrastructure as the last line that does not depend on the internet.
+2. **Order your fallback deliberately.** Public providers first for quality and cost, then perhaps a private model on your own infrastructure as the last line of dependancy.
 3. **Size the private fallback for the load it must carry.** If it has to serve real users during an outage, it needs real capacity, which usually means GPUs.
 4. **Plan for the extra latency.** While cloud providers are unreachable, each request first waits for them to fail. Applications with tight timeouts need to allow for that.
 5. **Keep per-application limits.** They stop fallback from becoming a hole in your budget.
