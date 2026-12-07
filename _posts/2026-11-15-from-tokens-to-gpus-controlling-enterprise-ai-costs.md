@@ -150,5 +150,5 @@ AI agent costs are shaped by many small decisions made by developers and platfor
 
 *Views are my own.*
 
-Tags: #FinOps #AI #Tokenomics #AgenticAI #PlatformEngineering #HuggingFace #Nutanix #NutanixMCX #MulticloudExperts #MCX #MCExperts
+Tags: #FinOps #AI #Tokenomics #AgenticAI #PlatformEngineering #Nutanix #NutanixMCX #MulticloudExperts #MCX #MCExperts
 
