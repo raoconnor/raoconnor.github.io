@@ -1,20 +1,3 @@
----
-title: "From Tokens to GPUs: Controlling Enterprise AI Costs with Nutanix Agent Gateway"
-author: "Russell OConnor"
-date: 2026-12-07
-categories:
-  - Cloud Infrastructure
-  - Artificial Intelligence
-tags:
-  - Nutanix
-  - PrivateAI
-  - AIInfrastructure
-  - HybridCloud
-  - DataSovereignty
----
-
-
-
 # From Tokens to GPUs: Controlling Enterprise AI Costs with Nutanix Agent Gateway
 
 
