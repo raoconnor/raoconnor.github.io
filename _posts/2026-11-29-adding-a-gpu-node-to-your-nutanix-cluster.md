@@ -200,7 +200,7 @@ Always check the NAI release notes and your server vendor's GPU qualification li
 
 *Views are my own.*
 
-tags: [GPUs, AI, Nutanix, NAI, NKP, Tokenomics]
+tags: Tags: #GPUs #AI #HuggingFace #Nutanix #NutanixMCX #MulticloudExperts #MCX #MCExperts
 
 ## Sources
 
