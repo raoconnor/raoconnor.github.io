@@ -6,7 +6,7 @@
 
 
 
-![import-model](https://raoconnor.github.io/docs/assets/images/nai-gw.png)
+![import-model](https://raoconnor.github.io/docs/assets/images/ai-gw.png)
 
 An application that calls a public AI API can stop replying when that API goes away, even though nothing inside your own data center has failed. Nutanix Agent Gateway closes that gap: it puts one endpoint in front of several models and falls back from public providers to a private model when they fail. My fellow Nutanix Multicloud Expert [Marco Fabbri](https://marcofabbri.com/) has recorded a clear, hands-on demo of exactly this, and it is worth ten minutes of your time.
 
