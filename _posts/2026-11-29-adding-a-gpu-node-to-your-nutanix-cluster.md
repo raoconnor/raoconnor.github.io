@@ -200,7 +200,7 @@ Always check the NAI release notes and your server vendor's GPU qualification li
 
 *Views are my own.*
 
-tags: Tags: #NutanixStories #MCExperts #MCX #Nutanix #NutanixMCX #MulticloudExperts #MCX #GPUs #AI
+Tags: #NutanixStories #MCExperts #MCX #Nutanix #NutanixMCX #MulticloudExperts #MCX #GPUs #AI
 
 ## Sources
 
