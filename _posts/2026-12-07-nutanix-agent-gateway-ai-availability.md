@@ -1,5 +1,5 @@
 
-# "How Nutanix Agent Gateway helps improve availability for applications relying on AI"
+# How Nutanix Agent Gateway helps improve availability for applications relying on AI
 
 *06 December 2026 · 3 min read*
 
