@@ -36,11 +36,15 @@ Marco builds a unified endpoint with three targets in order: Claude, then Gemini
 
 He then breaks things on purpose:
 
-| Test | What he broke | Who answered | What the application saw |
-| --- | --- | --- | --- |
-| Provider quota | Put first an Anthropic key limited to 3 requests a minute | Claude for three questions, Gemini for the fourth | No error. Calling Anthropic directly with that key returned a 429. |
-| No internet | Blocked outbound traffic from the node with a firewall rule | The local private model | Answers kept coming, a few seconds slower, because the gateway tried both cloud providers first |
-| Recovery | Reopened outbound traffic | Claude again, on the very next request | Nothing. No restart of the gateway or the application. |
+ What broke -> Who answered -> What the application saw 
+
+Provider quota | Put first an Anthropic key limited to 3 requests a minute | Claude for three questions, Gemini for the fourth | No error. Calling Anthropic directly with that key returned a 429. |
+No internet | Blocked outbound traffic from the node with a firewall rule | The local private model | Answers kept coming, a few seconds slower, because the gateway tried both cloud providers first |
+Recovery | Reopened outbound traffic | Claude again, on the very next request | Nothing. No restart of the gateway or the application. |
+
+Limits on the Provider quota 
+Blocked traffic to the API of the external AI providers
+
 
 The application needed no changes for any of this.
 
