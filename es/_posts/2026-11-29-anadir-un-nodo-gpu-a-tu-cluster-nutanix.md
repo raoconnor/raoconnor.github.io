@@ -1,5 +1,5 @@
 # Añadir un nodo GPU a tu clúster Nutanix
-18 nov 2026 · Russell OConnor
+29 nov 2026 · Russell OConnor
 
 *Tiempo estimado de lectura: 11 minutos*
 
