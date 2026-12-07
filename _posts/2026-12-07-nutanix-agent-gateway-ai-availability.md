@@ -71,7 +71,7 @@ Marco walks through the whole setup in the console: allowing models, adding clou
 
 **Read the post and watch the video:** [AI That Keeps Answering, by Marco Fabbri](https://marcofabbri.com/nai-gateway-fallback/)
 
-While you are there, have a look around [marcofabbri.com](https://marcofabbri.com/). Marco writes regularly about Nutanix Enterprise AI, NKP and running Nutanix as a platform, always from real lab work.
+While you are there, have a look around [marcofabbri.com](https://marcofabbri.com/). Marco writes regularly about Nutanix Enterprise AI, NKP and running Nutanix as a platform.
 
 ## Sources
 
