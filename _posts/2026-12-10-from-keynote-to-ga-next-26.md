@@ -10,7 +10,7 @@ With four weeks of 2026 left, it's a fair moment to check what shipped and has b
 
 | Announcement | Promised in April | Status at 5 Dec 2026 | Ref |
 | --- | --- | --- | --- |
-| NUS 5.3, Data Lens 2.0, NCM 2.0, NC2 on AWS GovCloud, vVols-to-AHV zero-copy migration, MongoDB integration | **GA at launch** | GA | [1] |
+| NUS 5.3, Data Lens 2.0, NCM 2.0, NC2 on AWS GovCloud, vVols-to-AHV zero-copy migration, MongoDB integration | GA at launch| **GA**  | [1] |
 | Service Provider Central (SP Central) | GA in H2 2026 | **GA** — August 2026 | [5][6] |
 | Nutanix Enterprise AI 2.8 with GA MCP Gateway | Part of the Agentic AI story | **GA** — 26 Aug 2026 | [5][14] |
 | NKP Metal (bare-metal Kubernetes) | GA in H2 2026 | **GA** in NKP 2.19 — 22 Oct 2026 | [7] |
