@@ -2,6 +2,7 @@
 
 Dec 5, 2026 · @Russell OConnor · *Draft — approx. 8-minute read*
 
+![import-model](https://raoconnor.github.io/docs/assets/images/next-26.png) 
 Nutanix .NEXT 2026 in Chicago in April had plenty of announcements of integrations or new products, and like all conference keynotes many of these were roadmap items scheduled for GA in the second half of this year.
 
 With four weeks of 2026 left, it's a fair moment to check what shipped and has been declared as generally available by Nutanix or its partners.
