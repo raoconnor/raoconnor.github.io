@@ -18,7 +18,7 @@ With four weeks of 2026 left, it's a fair moment to check what shipped and has b
 | GC2 on AWS European Sovereign Cloud | "Later this year" | **GA** (Germany region) — 28 Jul 2026 | [9] |
 | NC2 on Google Cloud with C3 bare metal and Hyperdisk | H2 2026 | **Live** with NCI 7.6 — July 2026 | [10] |
 | NetApp ONTAP as external storage for AHV | Later in 2026 | **Available** — 27 Oct 2026 | [11][12] |
-| NetApp Shift Toolkit zero-copy migration | Part of the NetApp story | Still "soon" | [11] |
+| NetApp Shift Toolkit zero-copy migration | Part of the NetApp story | "soon" | [11] |
 | NUS RDMA acceleration for S3 object storage | Later in 2026 | **Early access** only (Sept 2026) | [13] |
 | Neocloud multitenant AI portal and NCM usage-based metering | GA in H2 2026 | No GA announcement found | [3] |
 | FlexPod with Nutanix (Cisco + NetApp) | Later in 2026 | No GA announcement found | [4][15] |
