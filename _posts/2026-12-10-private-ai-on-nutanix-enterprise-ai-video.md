@@ -10,6 +10,9 @@ In this video I walk slowly through a working Nutanix Enterprise AI (NAI) lab, f
        alt="Watch: Nutanix Enterprise AI Walkthrough" style="width:30%;">
 </a>
 
+
+
+
 <a href="https://youtu.be/B0BNxSBwjho" target="_blank" rel="noopener">
   <img src="https://img.youtube.com/vi/B0BNxSBwjho/maxresdefault.jpg"
        alt="Watch: Nutanix Enterprise AI Walkthrough" style="width:100%;">
