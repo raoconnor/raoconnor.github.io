@@ -11,7 +11,7 @@ In this video I walk slowly through a working Nutanix Enterprise AI (NAI) lab, f
 </a>
 
 
-[![Watch: Nutanix Enterprise AI Walkthrough]([https://img.youtube.com/vi/B0BNxSBwjho/maxresdefault.jpg](https://raoconnor.github.io/docs/assets/images/Video-link.png)){:style="width:50%; display:block; margin:0 auto;"}](https://youtu.be/B0BNxSBwjho){:target="_blank" rel="noopener"}
+[![Watch: Nutanix Enterprise AI Walkthrough]([https://img.youtube.com/vi/B0BNxSBwjho/maxresdefault.jpg])(https://raoconnor.github.io/docs/assets/images/Video-link.png)){:style="width:50%; display:block; margin:0 auto;"}](https://youtu.be/B0BNxSBwjho){:target="_blank" rel="noopener"}
 
 ## Who it is for
 
