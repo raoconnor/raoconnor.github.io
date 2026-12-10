@@ -3,9 +3,6 @@ Most AI demos start at the chat window. This one starts at the hardware.
 
 In this video I walk slowly through a working Nutanix Enterprise AI (NAI) lab, from the AHV cluster up to a private, governed and costed AI endpoint. It is the companion to my blog series, *The real cost of AI inference: public API vs. private on Nutanix Enterprise AI*. The posts explain the why. The video shows the how.
 
-**[▶ Watch the video](VIDEO_LINK)** (about 18 minutes)
-
-[![Watch: Nutanix Enterprise AI Walkthrough](https://img.youtube.com/vi/B0BNxSBwjho/maxresdefault.jpg)](https://youtu.be/B0BNxSBwjho){:target="_blank" rel="noopener"}
 
 <a href="https://youtu.be/B0BNxSBwjho" target="_blank" rel="noopener">
   <img src="https://img.youtube.com/vi/B0BNxSBwjho/maxresdefault.jpg"
