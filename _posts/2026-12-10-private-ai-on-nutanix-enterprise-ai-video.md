@@ -46,7 +46,7 @@ This video pairs with the posts in the series:
 
 - [Adding a GPU Node to Your Nutanix Cluster](https://raoconnor.github.io/2026/11/29/adding-a-gpu-node-to-your-nutanix-cluster.html))
 - [Data sovereignty and AI inference](SOVEREIGNTY_LINK). When public is fine and when it isn't.
-- *What a public API really costs* (coming soon). The full cost comparison behind segment 7.
+
 
 
 
