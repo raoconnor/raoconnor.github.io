@@ -27,7 +27,9 @@ The T4 is a lab-grade card, not on NAI's production-validated GPU list. That is 
 
 ## What the video covers
 
-**1. The environment.** This is the part most demos skip, I go through the AHV hosts, the GPU, Prism Central, the NKP clusters and node pools, the GPU node advertising `nvidia.com/gpu`, and the VMs and capacity the whole stack needs. The message is that private AI is a normal Nutanix cluster plus a GPU, an NKP cluster and NAI. There is nothing exotic in it.
+**1. The environment.** AHV hosts, the GPU, Prism Central, the NKP clusters and node pools, and the VMs and capacity the whole stack needs.
+
+**2. GPU modes.** Explanation of how GPU are presented to workers - VGPU or passthrough mode. 
 
 **2. A tour of the NAI console.** Models, endpoints. and Infrastructure, showing the NKP instances and GPU workers. 
 
@@ -35,23 +37,14 @@ The T4 is a lab-grade card, not on NAI's production-validated GPU list. That is 
 
 **4. Creating an endpoint.** In the Nutanix Agent Gateway UI, I create a unified endpoint adding a provider API,and show load balancing vs failback work.
 
-**4. Add a GPU worker.** From Kubernetes deploy and additional GPU worker .
+**4. Add an addtional GPU worker.** From Kubernetes deploy and additional GPU worker .
 
-## The takeaway
-
-One AHV cluster, a GPU, NKP and NAI give you three things:
-
-- a private model for sensitive data
-- a governed route to public models for everything else
-- a cost per token you can defend in a business case
-
-The private platform costs the same whether you use it or not, while a public API scales with use. Knowing where those two lines cross is the business case.
 
 ## Read more
 
 This video pairs with the posts in the series:
 
-- [Sizing an AI Test Environment, Part 1: Choose the Hardware](PART1_LINK). The sizing behind the lab you see in the video.
+- [Adding a GPU Node to Your Nutanix Cluster](https://raoconnor.github.io/2026/11/29/adding-a-gpu-node-to-your-nutanix-cluster.html))
 - [Data sovereignty and AI inference](SOVEREIGNTY_LINK). When public is fine and when it isn't.
 - *What a public API really costs* (coming soon). The full cost comparison behind segment 7.
 
