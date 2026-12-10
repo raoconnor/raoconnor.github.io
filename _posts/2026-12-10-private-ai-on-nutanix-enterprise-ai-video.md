@@ -6,7 +6,7 @@ In this video I walk slowly through a working Nutanix Enterprise AI (NAI) lab, f
 ![import-model](https://raoconnor.github.io/docs/assets/images/Video-link.png)
 
 <a href="https://youtu.be/B0BNxSBwjho" target="_blank" rel="noopener">
-  <img src="https://img.youtube.com/vi/B0BNxSBwjho/maxresdefault.jpg"
+  <img src="https://raoconnor.github.io/docs/assets/images/Video-link.png"
        alt="Watch: Nutanix Enterprise AI Walkthrough" style="width:100%;">
 </a>
 
