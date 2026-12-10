@@ -5,6 +5,8 @@ In this video I walk slowly through a working Nutanix Enterprise AI (NAI) lab, f
 
 **[▶ Watch the video](VIDEO_LINK)** (about 18 minutes)
 
+[![Watch: Nutanix Enterprise AI Walkthrough](https://img.youtube.com/vi/B0BNxSBwjho/maxresdefault.jpg)](https://youtu.be/B0BNxSBwjho)
+
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5em 0;">
   <iframe src="https://www.youtube-nocookie.com/embed/B0BNxSBwjho"
           title="Nutanix Enterprise AI Walkthrough"
