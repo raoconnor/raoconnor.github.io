@@ -1,10 +1,3 @@
----
-layout: post
-title: "Video: Private AI on Nutanix Enterprise AI, from bare AHV to a governed, costed endpoint"
-date: 2026-12-10
-categories: [ai, nutanix]
-tags: [Nutanix Enterprise AI, NAI, NKP, AHV, GPU, Agent Gateway, AI inference]
----
 
 Most AI demos start at the chat window. This one starts at the hardware.
 
