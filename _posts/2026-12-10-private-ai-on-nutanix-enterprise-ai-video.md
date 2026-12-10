@@ -10,6 +10,7 @@ In this video I walk slowly through a working Nutanix Enterprise AI (NAI) lab, f
        alt="Watch: Nutanix Enterprise AI Walkthrough" style="width:100%;">
 </a>
 
+
 ## Who it is for
 
 It's aimed at infrastructure and cloud architects. If you run VMware or Nutanix today and someone has asked you to "stand up some AI", this is what that looks like on a platform you already know. I keep AI-developer detail light and focus on what you need to build, operate and pay for.
