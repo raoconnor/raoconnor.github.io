@@ -45,8 +45,7 @@ The T4 is a lab-grade card, not on NAI's production-validated GPU list. That is 
 This video pairs with the posts in the series:
 
 - [Adding a GPU Node to Your Nutanix Cluster](https://raoconnor.github.io/2026/11/29/adding-a-gpu-node-to-your-nutanix-cluster.html))
-- [Data sovereignty and AI inference](SOVEREIGNTY_LINK). When public is fine and when it isn't.
-
+- [Keeping AI at home: data sovereignty, latency and price control with Nutanix Enterprise AI]([SOVEREIGNTY_LINK](https://raoconnor.github.io/2026/11/19/keeping-ai-at-home.html))
 
 
 
