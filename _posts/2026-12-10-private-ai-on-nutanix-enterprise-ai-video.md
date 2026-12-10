@@ -5,6 +5,14 @@ In this video I walk slowly through a working Nutanix Enterprise AI (NAI) lab, f
 
 **[▶ Watch the video](VIDEO_LINK)** (about 18 minutes)
 
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5em 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+          title="Nutanix Enterprise AI Walkthrough"
+          style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
+</div>
+
 ## Who it is for
 
 It's aimed at infrastructure and cloud architects. If you run VMware or Nutanix today and someone has asked you to "stand up some AI", this is what that looks like on a platform you already know. I keep AI-developer detail light and focus on what you need to build, operate and pay for.
