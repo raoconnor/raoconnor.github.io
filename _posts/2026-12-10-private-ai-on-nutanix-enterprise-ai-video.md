@@ -11,7 +11,7 @@ It's aimed at infrastructure and cloud architects. If you run VMware or Nutanix 
 
 ## The lab
 
-The environment is deliberately ordinary:
+The environment is a HPOC provided by Nutanix:
 
 - **4-node AHV cluster**, managed from **Prism Central**
 - **One NVIDIA Tesla T4 GPU per host**, passed through to a Kubernetes worker
@@ -22,19 +22,15 @@ The T4 is a lab-grade card, not on NAI's production-validated GPU list. That is 
 
 ## What the video covers
 
-**1. The environment (about 4 minutes).** This is the part most demos skip and the part readers of my blog ask about most. I go through the AHV hosts, the GPU, Prism Central, the NKP clusters and node pools, the GPU node advertising `nvidia.com/gpu`, and the VMs and capacity the whole stack needs. The message is that private AI is a normal Nutanix cluster plus a GPU, an NKP cluster and NAI. There is nothing exotic in it.
+**1. The environment.** This is the part most demos skip, I go through the AHV hosts, the GPU, Prism Central, the NKP clusters and node pools, the GPU node advertising `nvidia.com/gpu`, and the VMs and capacity the whole stack needs. The message is that private AI is a normal Nutanix cluster plus a GPU, an NKP cluster and NAI. There is nothing exotic in it.
 
-**2. A tour of the NAI console.** Models, endpoints, API keys and the gateway. Those four ideas are the whole product for this video.
+**2. A tour of the NAI console.** Models, endpoints. and Infrastructure, showing the NKP instances and GPU workers. 
 
-**3. Deploying a private model.** I pick a model sized to the GPU, create an endpoint and watch it go active. The weights live on storage in my data centre, and prompts and responses never leave the cluster.
+**3. Deploying a private model.** I pick a model sized to the GPU, create an endpoint.
 
-**4. Testing the endpoint.** First in the UI, then with `curl` against the OpenAI-compatible API. That proves any application can use it. I point out the token counts in the response because they come back in the cost section.
+**4. Creating an endpoint.** In the Nutanix Agent Gateway UI, I create a unified endpoint adding a provider API,and show load balancing vs failback work.
 
-**5. Adding a public provider through the gateway.** Using Nutanix Agent Gateway, I register a public model alongside the private one. The same URL, key and code reach either model by changing one field. Private versus public isn't either/or: developers write to one API, and you decide which requests can leave the building.
-
-**6. Governance.** I scope API keys so a "clinical" app can only reach the private model and is refused by the public one. I use RBAC for who can deploy, and set token rate limits so a runaway script can't run up a bill. That turns data sovereignty into a setting you can show an auditor, not just a promise.
-
-**7. Observability and cost.** I show requests, tokens and latency per key, the traffic split between private and public, and GPU utilisation. Then I turn the token counts into money: cost per million tokens on private infrastructure compared with a public provider, and where the break-even sits.
+**4. Add a GPU worker.** From Kubernetes deploy and additional GPU worker .
 
 ## The takeaway
 
