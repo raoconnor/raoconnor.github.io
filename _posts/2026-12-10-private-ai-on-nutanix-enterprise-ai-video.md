@@ -54,6 +54,9 @@ This video pairs with the posts in the series:
 - [Data sovereignty and AI inference](SOVEREIGNTY_LINK). When public is fine and when it isn't.
 - *What a public API really costs* (coming soon). The full cost comparison behind segment 7.
 
-Next up is Video 2, a VMware-to-AHV migration with Nutanix Move.
 
-If you have questions about the lab build, especially getting a GPU node pool working on NKP, leave a comment. That part had a few lessons of its own and may get a post of its own.
+
+
+Tags: #NutanixStories #MCExperts #MCX #Nutanix #NutanixMCX #MulticloudExperts #MCX #GPUs #AI
+
+
