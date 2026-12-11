@@ -11,11 +11,16 @@ He described how most developers prefer the more expensive AI models, and compar
 
 In recent posts I've written about the load-balancing and failover modes in Nutanix Agent Gateway. The idea is to change the relationship between consumer and model from monogamous to polyamorous. In reality, though, these are tools, and we should be using the right tool for the job.
 
+
 If we measure the token cost per outcome, and we can get the same outcome at a much lower cost, that's step one in getting the best value from our AI spend.
+
+![import-model](https://raoconnor.github.io/docs/assets/images/ai-gateway.png)
 
 ## But how do we choose the model?
 
 Laurent explained that Cast AI has a tool called Kimchi, which sits between AI-assisted developers and the models. Its auto-router keeps quality up while moving developers onto models with a lower token cost.
+
+![import-model](https://raoconnor.github.io/docs/assets/images/ai-router.png)
 
 What made me sit up, though, was how quickly the cost per outcome can change. When Amazon Ergo became generally available on 1 December 2026, it lowered the token cost per outcome. Laurent explained that the auto-router picked this up and switched developers to Ergo, which saved a lot of money.
 
