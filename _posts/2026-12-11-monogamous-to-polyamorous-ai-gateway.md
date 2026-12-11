@@ -20,7 +20,7 @@ If we measure the token cost per outcome, and we can get the same outcome at a m
 
 Laurent explained that Cast AI has a tool called Kimchi, which sits between AI-assisted developers and the models. Its auto-router keeps quality up while moving developers onto models with a lower token cost.
 
-![import-model](https://raoconnor.github.io/docs/assets/images/ai-router.png)
+![import-model](https://raoconnor.github.io/docs/assets/images/ai-auto-router.png)
 
 What made me sit up, though, was how quickly the cost per outcome can change. When Amazon Ergo became generally available on 1 December 2026, it lowered the token cost per outcome. Laurent explained that the auto-router picked this up and switched developers to Ergo, which saved a lot of money.
 
