@@ -1,4 +1,5 @@
-# A good workman never blames his tools, because a good workman carries the right tools in his bag.
+# A good workman never blames his tools...
+## because a good workman carries the right tools in his bag.
 
 Recently I've been putting a question to leadership: *"The company has married me to Copilot, but in my free time I prefer to be with Claude. Can I bring him to the office?"* I've even offered to have the subscription cost taken out of my salary.
 
