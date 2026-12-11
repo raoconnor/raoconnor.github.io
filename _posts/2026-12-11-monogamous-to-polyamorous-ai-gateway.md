@@ -10,7 +10,7 @@ He described how most developers prefer the more expensive AI models, and compar
 ## Why you need to put a gateway in the path
 
 
-In recent posts I've written about the load-balancing and failover modes in Nutanix Agent Gateway. The idea is to change the relationship between consumer and model from monogamous to polyamorous. In reality, though, these are tools, and we should be using the right tool for the job.
+In recent posts I've written about the load-balancing and failover modes in Nutanix Agent Gateway. The idea is to change the relationship between consumer and model from monogamous to polyamorous. While we have subjective preferences, in reality, these are tools, and we should be using the right tool for the job.
 
 
 If we measure the token cost per outcome, and we can get the same outcome at a much lower cost, that's step one in getting the best value from our AI spend.
