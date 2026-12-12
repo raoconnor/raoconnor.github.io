@@ -1,6 +1,6 @@
 # Multi-Model AI Strategies Cut Inference Costs.
 
-Recently I've been putting a question to leadership: *"The company has married me to Copilot, but in my free time I prefer to be with Claude. Can I legitimize this second relationship ?"* I've even offered to have the subscription cost taken out of my salary.
+Recently I've been putting a question to leadership: *"The company has married me to Copilot, but in my free time I prefer to be with Claude. Can I legitimize this second relationship ?"* I've even offered to have the subscription cost taken out of my salary. Like most people I want to use the best model, and get frustrated when underperforming models fail to achieve outcomes.
 
 At the FinOps Foundation Tech Summit in December, one presentation caught my attention. Laurent Gil from Cast AI explained **"Why token price can mislead, and how to measure what an outcome actually costs."**
 
