@@ -1,4 +1,4 @@
-
+# A
 Most AI demos start at the chat window. This one starts at the hardware.
 
 In this video I walk slowly through a working Nutanix Enterprise AI (NAI) lab, from the AHV cluster up to a private models and AI endpoints.
