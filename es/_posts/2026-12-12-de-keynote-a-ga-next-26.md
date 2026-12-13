@@ -26,7 +26,7 @@
 | FlexPod con Nutanix (Cisco + NetApp) | Más adelante en 2026 | No se ha encontrado anuncio de GA | [4][15] |
 | "Nutanix Agentic AI" como solución completa | Solución completa en el S2 de 2026 | Componentes principales en GA; no se ha encontrado una declaración única de GA | [1][5] |
 
-En resumen: la mayor parte de la hoja de ruta de infraestructura y de libertad de elección de almacenamiento, así como la propuesta de Kubernetes, ya ha llegado.
+En resumen: la mayor parte de la hoja de ruta de infraestructura y de almacenamiento externo, así como la propuesta de Kubernetes, ya ha llegado.
 
 ## Qué se ha lanzado: elección de almacenamiento y nube híbrida
 
