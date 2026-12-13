@@ -36,7 +36,7 @@ The T4 is a lab-grade card, not on NAI's production-validated GPU list. That is 
 
 **4. Creating an endpoint.** In the Nutanix Agent Gateway UI, I create a unified endpoint adding a provider API,and show load balancing vs failback work.
 
-**4. Add an addtional GPU worker.** From Kubernetes deploy and additional GPU worker .
+**4. Add an addtional GPU worker.** From Kubernetes deploy and additional GPU worker.
 
 
 ## Read more
