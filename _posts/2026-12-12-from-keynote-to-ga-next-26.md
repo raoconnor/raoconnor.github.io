@@ -89,3 +89,5 @@ Compared with the April keynote, Nutanix has delivered on time on most of its in
 14. Blocks & Files, "Nutanix adds more rooms to its agentic AI building", 26 Aug 2026 — https://www.blocksandfiles.com/hci/2026/08/26/nutanix-adds-more-rooms-to-its-agentic-ai-building/5292580
 15. HCI Insights, "Cisco at Nutanix .NEXT 2026" — https://www.hci-insights.com/cisco-at-nutanix-next-2026/
 16. CXOToday, "Virtualization Vendors Court Small IT Environments as VMware Alternatives Multiply", Dec 2026 — https://cxotoday.com/hardware/virtualization-small-it-environments-nutanix-element/
+
+Tags: #NutanixStories #.Next #Nutanix #MCX #MCExperts #NutanixMCX #MulticloudExperts
