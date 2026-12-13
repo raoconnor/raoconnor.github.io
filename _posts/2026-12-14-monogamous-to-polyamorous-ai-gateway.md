@@ -28,4 +28,5 @@ As new models are released and providers revise their token prices, you'll leave
 
 In a regulated environment, the reaction to auto-routing is understandably cautious. Even so, the first piece of the puzzle is an agent gateway that can limit which models are available and lets an admin route work to cheaper models that can still do the job.
 
-Tags: #Tokenomics #NutanixStories #MCExperts #Nutanix #NutanixMCX #MulticloudExperts #MCX #FinOps #AI
+
+Tags: #Tokenomics #FinOps #AI #NutanixStories #Nutanix #MCX #MCExperts #NutanixMCX #MulticloudExperts
