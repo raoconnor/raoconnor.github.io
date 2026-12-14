@@ -1,5 +1,8 @@
 
-Bare-metal cloud is not automatically cheaper than native cloud. However it may be worth including NC2 in your business case in specific conditions: such as when you own portable licenses, migration is lift and shift and application transformation is not possible.
+### Bare-metal cloud is not automatically cheaper than native cloud. However it may be worth including NC2 in your business case in specific conditions: such as when you own portable licenses, migration is lift and shift and application transformation is not possible.
+
+![import-model](https://raoconnor.github.io/docs/assets/images/dc-cloud.png)  
+
 
 ## What NC2 is and how you pay for it
 
