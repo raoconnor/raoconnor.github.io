@@ -11,7 +11,7 @@ You pay two bills:
 - **The bare-metal node, paid to the cloud provider.** For example, an AWS i4i.metal (64 cores, 1,024 GiB RAM, 8 × 3.75 TB local NVMe) lists at about $10.98 per hour on demand in us-east-1, and about $5.08 per hour on a 3-year no-upfront commitment. On Azure, an AN36P node (36 cores, 768 GiB, ~20 TB NVMe) is $5.49 per hour PAYG in US East 2 and $6.55 in West Europe, with listed reservation discounts of 36% (1 year) and 58% (3 years).
 - **The Nutanix software licence, paid to Nutanix.** PAYG is metered per physical core: NCI Pro $0.104 and NCI Ultimate $0.131 per core-hour. That's $6.66 per hour for NCI Pro on a 64-core i4i.metal. Existing on-premises term licences can be moved to NC2 (licence portability), and term pricing is quoted by Nutanix.
 
-Two constraints matter for sizing: clusters start at three nodes Azure supports 3 to 28 nodes per cluster](https://learn.microsoft.com/en-us/azure/baremetal-infrastructure/workloads/nc2-on-azure/available-regions-skus, and you pay for whole servers, whether they are full or not.
+Two constraints matter for sizing: clusters start at three nodes Azure supports 3 to 28 nodes per cluster, and you pay for whole servers, whether they are full or not.
 
 ## VMs in native cloud cost levers
 
