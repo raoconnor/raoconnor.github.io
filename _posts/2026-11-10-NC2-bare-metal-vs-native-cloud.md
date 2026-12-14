@@ -1,8 +1,3 @@
----
-layout: post
-title: "NC2 on AWS and Azure: when bare-metal cloud is cheaper than native cloud"
-date: 2026-12-14
----
 
 Bare-metal cloud is not automatically cheaper than native cloud. However it may be worth including NC2 in your business case in specific conditions: such as when you own portable licenses, migration is lift and shift and application transformation is not possible.
 
