@@ -6,7 +6,7 @@ About an 8-minute read.
 
 ![metro-dc](https://raoconnor.github.io/docs/assets/images/twin-datacenters.png) 
 
-**moving from a stretched on-premises cluster to a multi-AZ cloud region doesn't automatically give your virtual machines the same protection.**
+**Moving from a stretched on-premises cluster to a multi-AZ cloud region doesn't automatically give your virtual machines the same protection.**
 
 ## The assumption
 
@@ -111,14 +111,5 @@ Before assuming that a multi-AZ region replaces a metro cluster, go through the 
 
 If the answer is yes, availability zones and regional services will likely give you better resilience than you have today. If the answer is no, the availability zones are just three places for the VM to be unavailable from, unless you design and pay for something more.
 
----
+Tags #NutanixStories #Nutanix #MCX #MCExperts #NutanixMCX #MulticloudExperts
 
-**Sources**
-
-- [Amazon Compute Service Level Agreement](https://aws.amazon.com/ec2-sla/)
-- [Azure SLA for Virtual Machines](https://www.azure.cn/en-us/support/sla/virtual-machines/index.html)
-- [Microsoft Learn: Best practices for high availability with Azure VMs and managed disks](https://learn.microsoft.com/azure/virtual-machines/disks-high-availability)
-- [Azure: Update on inter-availability zone data transfer pricing](https://azure.microsoft.com/updates/update-on-interavailability-zone-data-transfer-pricing)
-- [AWS Architecture Blog: Exploring data transfer costs for AWS managed databases](https://aws.amazon.com/blogs/architecture/exploring-data-transfer-costs-for-aws-managed-databases)
-- [Nutanix: Ensuring resilient mission-critical applications](https://www.nutanix.com/blog/ensuring-resilient-mission-critical-applications)
-- [Nutanix: Design overview of AHV Metro on NC2 on AWS](https://www.nutanix.com/blog/design-overview-ahv-metro-on-nutanix-cloud-clusters-nc2-on-aws)
