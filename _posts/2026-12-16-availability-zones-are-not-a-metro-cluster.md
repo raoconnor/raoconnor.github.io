@@ -2,12 +2,11 @@
 
 # Availability Zones are not a metro Cluster
 
-## moving from a stretched on-premises cluster to a multi-AZ cloud region doesn't automatically give your virtual machines the same protection. 
-
 About an 8-minute read.
 
-
 ![metro-dc](https://raoconnor.github.io/docs/assets/images/twin-datacenters.png) 
+
+**moving from a stretched on-premises cluster to a multi-AZ cloud region doesn't automatically give your virtual machines the same protection.**
 
 ## The assumption
 
