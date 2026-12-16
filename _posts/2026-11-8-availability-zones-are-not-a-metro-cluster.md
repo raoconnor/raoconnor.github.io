@@ -1,6 +1,6 @@
 
 
-# Availability Zones are not a metro Cluster
+# Availability Zones are not a Metro Cluster
 
 About an 8-minute read.
 
