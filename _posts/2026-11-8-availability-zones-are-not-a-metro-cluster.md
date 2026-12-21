@@ -16,7 +16,7 @@ Then the cloud conversation starts. The public cloud region has three availabili
 
 It can. But only if the workload is built for it, and that is the part that tends to get missed.
 
-The core difference is simple: **in a metro cluster, high availability is a property of the infrastructure. In the public cloud, high availability is a property of the application architecture.**
+The core difference is simple: **in a metro cluster, high availability is a property of the infrastructure. In the public cloud, reliability is a shared responsibility.**
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
   <iframe
