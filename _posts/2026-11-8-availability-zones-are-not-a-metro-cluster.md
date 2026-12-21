@@ -18,6 +18,8 @@ It can. But only if the workload is built for it, and that is the part that tend
 
 The core difference is simple: **in a metro cluster, high availability is a property of the infrastructure. In the public cloud, reliability is a shared responsibility.**
 
+&nbsp;
+
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
   <iframe
     src="https://www.youtube-nocookie.com/embed/CWOdiHaZUmM"
@@ -28,7 +30,7 @@ The core difference is simple: **in a metro cluster, high availability is a prop
   </iframe>
 </div>
 
-
+&nbsp;
 
 ## How cloud-native applications use availability zones
 
