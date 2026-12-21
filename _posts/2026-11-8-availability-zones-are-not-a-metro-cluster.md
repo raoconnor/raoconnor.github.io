@@ -18,6 +18,18 @@ It can. But only if the workload is built for it, and that is the part that tend
 
 The core difference is simple: **in a metro cluster, high availability is a property of the infrastructure. In the public cloud, high availability is a property of the application architecture.**
 
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/CWOdiHaZUmM"
+    title="Metro Cluster vs Cloud Availability Zones"
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+    allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+</div>
+
+
+
 ## How cloud-native applications use availability zones
 
 Cloud-native applications don't expect any single server to survive. They assume instances will fail, and they spread the risk across zones.
